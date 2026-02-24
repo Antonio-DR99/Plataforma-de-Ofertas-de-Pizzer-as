@@ -1,0 +1,16 @@
+{
+    "titulo": "pizzeria centro ",
+    "descripcion": "Esto es un texto de ejemplo",
+    "tipo": "descuento",
+    "codigo": "",
+    "cadena": "telepizza",
+    "provincia": "barcelona",
+    "fecha_inicio": "2026-02-06",
+    "fecha_fin": "2026-02-08",
+    "precio_original": "15",
+    "precio_descuento": "15",
+    "enlace": "https:\/\/www.youtube.com\/shorts\/Su1MGrGYbVk",
+    "usuario": "Pepe",
+    "id": "69847cdc04a61",
+    "archivo": "20260206-20260208-barcelona-descuento-telepizza-69847cdc04a61.json"
+}

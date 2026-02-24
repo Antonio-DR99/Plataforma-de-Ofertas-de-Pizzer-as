@@ -1,0 +1,16 @@
+{
+    "titulo": "pizzeria centro ",
+    "descripcion": "hola a todos ",
+    "tipo": "descuento",
+    "codigo": "",
+    "cadena": "dominos",
+    "provincia": "sevilla",
+    "fecha_inicio": "2026-06-26",
+    "fecha_fin": "2026-07-01",
+    "precio_original": "100",
+    "precio_descuento": "90",
+    "enlace": "https:\/\/www.youtube.com\/shorts\/Su1MGrGYbVk",
+    "usuario": "antonio ",
+    "id": "697b52bf04bbf",
+    "archivo": "20260626-20260701-sevilla-descuento-dominos-697b52bf04bbf.json"
+}

@@ -1,0 +1,16 @@
+{
+    "titulo": "Pizzeria Peligros",
+    "descripcion": "Esto es un texto de ejemplo",
+    "tipo": "cupon",
+    "codigo": "12445433",
+    "cadena": "papa_johns",
+    "provincia": "valencia",
+    "fecha_inicio": "2026-02-04",
+    "fecha_fin": "2026-02-19",
+    "precio_original": "17",
+    "precio_descuento": "5",
+    "enlace": "https:\/\/www.youtube.com\/shorts\/Su1MGrGYbVk",
+    "usuario": "Jose",
+    "id": "69847d24c5e70",
+    "archivo": "20260204-20260219-valencia-cupon-papa_johns-69847d24c5e70.json"
+}

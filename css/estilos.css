@@ -1,0 +1,227 @@
+:root {
+  --bg-color: #ffffff;
+  --panel-bg: #f9f9f9;
+  --text-color: #000000;
+  --accent-red: #d9381e;
+  --accent-green: #28a745;
+  --accent-yellow: #ffc107;
+  --shadow-color: #000;
+  --font-heading: "Press Start 2P", cursive;
+  --font-body: "VT323", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  margin: 0;
+  line-height: 1.4;
+  padding-bottom: 50px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  color: var(--accent-red);
+  text-shadow: 2px 2px 0px var(--shadow-color);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+header.main-header {
+  text-align: center;
+  padding: 2rem;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--accent-red),
+    var(--accent-red) 20px,
+    #fff 20px,
+    #fff 40px
+  );
+  border-bottom: 4px solid var(--shadow-color);
+}
+
+header.main-header h1 {
+  background-color: var(--panel-bg);
+  display: inline-block;
+  padding: 1rem;
+  border: 4px solid var(--shadow-color);
+  box-shadow: 8px 8px 0px var(--shadow-color);
+}
+
+.subtitle {
+  font-family: var(--font-heading);
+  color: #fff;
+  text-shadow: 2px 2px 0 #000;
+  background-color: var(--shadow-color);
+  display: inline-block;
+  padding: 0.5rem;
+  margin-top: 10px;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.panel {
+  background-color: var(--panel-bg);
+  border: 4px solid var(--shadow-color);
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 8px 8px 0px var(--shadow-color);
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.form-row .form-group {
+  flex: 1;
+  min-width: 200px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.5rem;
+  font-family: var(--font-body);
+  font-size: 1.2rem;
+  border: 2px solid var(--shadow-color);
+  background-color: #fff;
+  border-radius: 0;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 2px 2px 0px var(--accent-green);
+  border-color: var(--accent-green);
+}
+
+.btn-retro {
+  background-color: var(--accent-green);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  border: 2px solid var(--shadow-color);
+  padding: 1rem 2rem;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0px var(--shadow-color);
+  transition:
+    transform 0.1s,
+    box-shadow 0.1s;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.btn-retro:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--shadow-color);
+}
+
+.btn-retro:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
+
+.oferta-card {
+  border: 2px dashed var(--accent-red);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background-color: #fff;
+  position: relative;
+  color: white
+}
+
+.oferta-card h3 {
+  color: var(--accent-red);
+  font-size: 1rem;
+}
+
+.oferta-tag {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: var(--accent-yellow);
+  color: #000;
+  padding: 5px 10px;
+  border: 2px solid #000;
+  font-family: var(--font-heading);
+  font-size: 0.6rem;
+  transform: rotate(5deg);
+}
+
+/* Spinner and Messages */
+.hidden {
+  display: none;
+}
+
+#loading {
+  text-align: center;
+  color: #fff;
+  font-family: var(--font-heading);
+  margin-bottom: 1rem;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 8px solid #fff;
+  border-top: 8px solid var(--accent-red);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 10px;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+#mensaje-sistema {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 2px solid #fff;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.msg-success {
+  background-color: var(--accent-green);
+  color: #fff;
+}
+
+.msg-error {
+  background-color: var(--accent-red);
+  color: #fff;
+}

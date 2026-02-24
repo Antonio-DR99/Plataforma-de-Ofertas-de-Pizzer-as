@@ -1,0 +1,32 @@
+[
+    {
+        "archivo": "20260626-20260701-sevilla-descuento-dominos-697b52bf04bbf.json",
+        "titulo": "pizzeria centro ",
+        "provincia": "sevilla",
+        "tipo": "descuento",
+        "cadena": "dominos",
+        "fecha_inicio": "2026-06-26",
+        "fecha_fin": "2026-07-01",
+        "precio_descuento": "90"
+    },
+    {
+        "archivo": "20260206-20260208-barcelona-descuento-telepizza-69847cdc04a61.json",
+        "titulo": "pizzeria centro ",
+        "provincia": "barcelona",
+        "tipo": "descuento",
+        "cadena": "telepizza",
+        "fecha_inicio": "2026-02-06",
+        "fecha_fin": "2026-02-08",
+        "precio_descuento": "15"
+    },
+    {
+        "archivo": "20260204-20260219-valencia-cupon-papa_johns-69847d24c5e70.json",
+        "titulo": "Pizzeria Peligros",
+        "provincia": "valencia",
+        "tipo": "cupon",
+        "cadena": "papa_johns",
+        "fecha_inicio": "2026-02-04",
+        "fecha_fin": "2026-02-19",
+        "precio_descuento": "5"
+    }
+]

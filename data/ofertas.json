@@ -1,0 +1,18 @@
+[
+    {
+        "id": "6985a68a2ac24",
+        "titulo": "Pizzeria granada",
+        "descripcion": "esto es un tipo de ejemplo",
+        "tipo": "cupon",
+        "codigo": "pizza10",
+        "cadena": "telepizza",
+        "provincia": "valencia",
+        "fecha_inicio": "2026-02-06",
+        "fecha_fin": "2026-02-08",
+        "precio_original": "15",
+        "precio_descuento": "10",
+        "enlace": "https:\/\/www.youtube.com\/shorts\/Su1MGrGYbVk",
+        "usuario": "Antonio",
+        "fecha_creacion": "2026-02-06 09:30:02"
+    }
+]
